@@ -1,0 +1,10 @@
+{
+  "product": {
+    "name": "Dymatize ISO100 Gourmet Chocolate 5lb",
+    "url": "https://gnc.cr/product/dymatize-iso100-gourmet-chocolate-5-lb-71-servings/"
+  },
+  "notifications": {
+    "slack_enabled": true,
+    "notify_on_decrease": true
+  }
+}
